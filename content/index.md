@@ -1,16 +1,6 @@
 ---
-title: Home
-draft: false
+title: Welcome to Quartz
 ---
-This is a journal of my fantasy world which will walk you though things about my world that will be needed for your [[Character creations]].
 
-
-You can start by looking at the [[About The Campaign]] page.
-
-You can also see the [[Magic of the World]] to know how common or rare magic is in places.
-
-You can look into my homebrew rules in [[Home rules]].
-____
-[[Kingdoms]] can be the start point to read through the lore of the world.
-
-[[All tags]] is a technical document that is made to gather every tag in one place
+This is a blank Quartz installation.
+See the [documentation](https://quartz.jzhao.xyz) for how to get started.
