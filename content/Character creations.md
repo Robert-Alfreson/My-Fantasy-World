@@ -1,0 +1,1 @@
+I recommend you to read thought the kingdom's introductions before deciding on which one you like. If you want to see by race for kingdoms, you can use the #elven, #dwarven, #human, #mixed to see the kingdoms.
