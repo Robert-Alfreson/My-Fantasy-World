@@ -2,7 +2,7 @@
 title: Home
 draft: false
 ---
-This is a journal of my fantasy world which will walk you though things about my world that will be needed for your [[Character creations]].
+This is a journal of my fantasy world which will walk you though things about my world that will be needed for both your [[Character creations]] and general knowledge.
 
 
 You can start by looking at the [[About The Campaign]] page.

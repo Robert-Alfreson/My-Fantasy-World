@@ -1,2 +1,3 @@
 #continent
-Dalemeynzel is the continent north east of the world center with [[Asphosenia]] to the North and West, [[Eridmumri]] Dynasty to the North East and the [[Mondime Tribes]] to the South.
+Dalemeynzel is the continent west of the world center with [[Asphosenia]] in the North and West, [[Eridmumri]] Dynasty in the North East and the [[Mondime Tribes]] in the South.
+
