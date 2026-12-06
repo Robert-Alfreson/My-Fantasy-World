@@ -78,9 +78,3 @@ Council farther decide on the decisions made by the monarch.
 
 # Culture and society
 
-# [[The Timeline]] of Uzarath
-123 years ago : Year 45 - Birth of Princess [[Nelaser Falvaul]] of [[Uzarath]]
-5 years ago : Year 163 - Death of King [[Galadher Falavaul]] of [[Uzarath]]
-
-
-# Also See
