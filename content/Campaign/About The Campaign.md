@@ -1,1 +1,1 @@
-The Campaign will start in [[Kingdoms/Continents/Megryhelm/index|index|Megryhelm]] continent in [[Uzarath]]
+The Campaign will start in [[Kingdoms/Continents/Megryhelm/index|Megryhelm]] continent in [[Uzarath]]
