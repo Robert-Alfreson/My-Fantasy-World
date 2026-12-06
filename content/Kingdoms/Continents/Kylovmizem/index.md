@@ -1,3 +1,7 @@
+---
+title: Kylovmizem
+---
+
 #continent
 [[Sevomic]] Republic 
 The [[Erazar]] Empire 

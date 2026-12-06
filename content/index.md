@@ -12,7 +12,7 @@ You can also see the [[Magic of the World]] to know how common or rare magic is 
 
 You can look into my homebrew rules in [[Home rules]].
 ____
-[[Kingdoms]] can be the start point to read through the lore of the world.
+[[Kingdoms/index]] can be the start point to read through the lore of the world.
 
 [[All tags]] is a technical document that is made to gather every tag in one place
 # Navigation

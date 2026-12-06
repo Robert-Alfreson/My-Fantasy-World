@@ -5,7 +5,7 @@ title: Kingdoms
 There are less than 20 kingdoms in the known world by the time this journal is being written, [[The Great War of Marchosias]] had wiped the world clean of smaller nations, making them join or be conquered by larger kingdoms. 
 
 
-### [[Megryhelm]] continent
+### [[Kingdoms/Continents/Megryhelm/index]] continent
 
 The [[Dulgadine]] Kingdom
 
@@ -29,7 +29,7 @@ The [[Yoreduo]] Union
 
 The Underwater Kingdom of [[Aldorus]] 
 ____
-### [[Dalemeynzel]] continent
+### [[Kingdoms/Continents/Dalemeynzel/index]] continent
 
 The Federal Coalition of [[Asphosenia]]
 
@@ -37,7 +37,7 @@ The [[Eridmumri]] Dynasty
 
 The [[Mondime Tribes]] 
 ____
-### [[Kylovmizem]] continent
+### [[Kingdoms/Continents/Kylovmizem/index]] continent
 
 [[Sevomic]] Republic 
 

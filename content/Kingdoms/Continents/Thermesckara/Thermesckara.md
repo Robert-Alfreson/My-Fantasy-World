@@ -1,3 +1,7 @@
+---
+title: Thermesckara
+---
+
 #continent
 The Nation of [[Nozamaz]] 
 The [[Adammuldal]] Kingdom 
