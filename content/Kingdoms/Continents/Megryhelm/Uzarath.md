@@ -1,5 +1,5 @@
 ---
-title: Uzarath
+title: The Kingdom of Uzarath
 tags:
   - elven
   - country
@@ -8,7 +8,7 @@ tags:
 
 [[Elves|Elven]] kingdom that lives for the forests and nature. A very peaceful kingdom with its friendly people. Mostly filled with forest and jungles, many Uzarian are foresters and largest export is wood and plant related goods. Currently ruled by the young [[Nelaser Falvaul]], daughter of the late King [[Galadher Falavaul]]. 
 
-Most of the residence are [[Elves]] but other races, such as [[Humans]] are allowed to live here freely as well. Their land is filled with tourist spots making everyone all over the world to come visit this kingdom once in their lifetime.
+Most of the residence are [[Elves]] but other races, such as [[Humans|Humans]] are allowed to live here freely as well. Their land is filled with tourist spots making everyone all over the world to come visit this kingdom once in their lifetime.
 
 
 # History

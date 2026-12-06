@@ -2,7 +2,8 @@
 title: Home
 draft: false
 ---
-This is a journal of my fantasy world which will walk you though things about my world that will be needed for both your [[Character creations]] and general knowledge.
+# About
+This is a journal of my fantasy world which will walk you though things about my world that will be needed for both your [[Character Creations]] and general knowledge.
 
 
 You can start by looking at the [[About The Campaign]] page.
@@ -14,3 +15,7 @@ ____
 [[Kingdoms]] can be the start point to read through the lore of the world.
 
 [[All tags]] is a technical document that is made to gather every tag in one place
+# Navigation
+
+You can click on the notes you can see on the right. And Shift Click to see the folder pages
+

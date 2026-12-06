@@ -2,7 +2,7 @@
 title: Kingdoms
 ---
 # The Kingdoms of The Known World
-There are less than 20 kingdoms in the known world by the time this journal is being written, [[The Great War of Royaume]] had wiped the world clean of smaller nations, making them join or be conquered by larger kingdoms. 
+There are less than 20 kingdoms in the known world by the time this journal is being written, [[The Great War of Marchosias]] had wiped the world clean of smaller nations, making them join or be conquered by larger kingdoms. 
 
 
 ### [[Megryhelm]] continent
