@@ -5,7 +5,7 @@ title: Kingdoms
 There are less than 20 kingdoms in the known world by the time this journal is being written, [[The Great War of Marchosias]] had wiped the world clean of smaller nations, making them join or be conquered by larger kingdoms. 
 
 
-### [[Kingdoms/Continents/Megryhelm/index]] continent
+### [[Kingdoms/Continents/Megryhelm/index|Megryhelm]] continent
 
 The [[Dulgadine]] Kingdom
 
@@ -15,7 +15,7 @@ The Kingdom of [[Uzarath]]
 
 The [[Melavdia]] Empire 
 ____
-### [[Thermesckara]] continent
+### [[Kingdoms/Continents/Thermesckara/index|Thermesckara]] continent
 
 The Nation of [[Nozamaz]] 
 
@@ -29,7 +29,7 @@ The [[Yoreduo]] Union
 
 The Underwater Kingdom of [[Aldorus]] 
 ____
-### [[Kingdoms/Continents/Dalemeynzel/index]] continent
+### [[Kingdoms/Continents/Dalemeynzel/index|Dalemeynzel]] continent
 
 The Federal Coalition of [[Asphosenia]]
 
@@ -37,7 +37,7 @@ The [[Eridmumri]] Dynasty
 
 The [[Mondime Tribes]] 
 ____
-### [[Kingdoms/Continents/Kylovmizem/index]] continent
+### [[Kingdoms/Continents/Kylovmizem/index|Kylovmizem]] continent
 
 [[Sevomic]] Republic 
 
