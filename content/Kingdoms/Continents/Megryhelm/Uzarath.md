@@ -12,7 +12,7 @@ Most of the residence are [[Elves]] but other races, such as [[Humans|Humans]] a
 
 
 # History
-Formerly 4 nations, the king [[Galadher Falavaul]] of [[Vlorya]] united the [[Wood Elves]] of [[Ilvolkot]], The [[High Elves]] of the [[Beltiem]], and the [[Drows]] of [[Llhimegar]] and The [[Trimnoxfys]] Kingdom of the [[Humans]] during [[The Great War of Royaume]]. [[Galadher Falavaul]] 
+Formerly 4 nations, the king [[Galadher Falavaul]] of [[Vlorya]] united the [[Wood Elves]] of [[Ilvolkot]], The [[High Elves]] of the [[Beltiem]], and the [[Drows]] of [[Llhimegar]] and The [[Trimnoxfys]] Kingdom of the [[Humans]] during [[The Great War of Marchosias]].
 
 # Geography
 
